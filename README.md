@@ -1,16 +1,25 @@
 ## Hi there 👋
 
-<!--
-**opcode-zero/opcode-zero** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Tech enthusiast interested in Linux, programming, and technology.
 
-Here are some ideas to get you started:
+🐧 Linux user
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔧 Exploring open-source projects
+
+🌐 Interested in networking and cybersecurity
+
+🤖 Learning about AI and automation
+
+🚀 Always learning something new
+
+🛠️ Technologies & Tools
+
+Linux / Arch Linux btw
+
+Git & GitHub
+
+Python
+
+Wireshark
+
+📫 Connect with me
