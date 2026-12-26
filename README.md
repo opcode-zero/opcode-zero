@@ -11,7 +11,7 @@
 🤖 Learning about AI and automation
 
 🚀 Always learning something new
-
+_____________________________________________________________________________
 🛠️ Technologies & Tools
 
 Linux / Arch Linux btw
